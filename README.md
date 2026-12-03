@@ -10,13 +10,13 @@ Software Engineer specializing in scalable backend architectures, enterprise Bus
 - **Job Role:** Software Engineer at Enfy Technologies
 - **Core Skills:** Android Studio, Flutter, Java, SpringBoot
 
-- 
+ 
 - **Job Role:** Software Engineer at VirtueServe
 - **Core Skills:** jBPM, Kogito, Java, SpringBoot
 
 ---
 
 ### 📫 Get in Touch
-- **Portfolio / Website:** [yusuf-musaib.github.io](https://yusufmusaib-dev.github.io/about-me/)]
+- **Portfolio / Website:** [yusuf-musaib.github.io](https://yusufmusaib-dev.github.io/about-me/)
 - **Email:** [yusufmusaib.dev@gmail.com](mailto:yusufmusaib.dev@gmail.com)
 - **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/yusuf-musaib-855391191)
