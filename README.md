@@ -17,6 +17,6 @@ Software Engineer specializing in scalable backend architectures, enterprise Bus
 ---
 
 ### 📫 Get in Touch
-- **Portfolio / Website:** [yusuf-musaib.github.io]([https://github.com/yusufmusaib-dev/about-me](https://yusufmusaib-dev.github.io/about-me/))
+- **Portfolio / Website:** [yusuf-musaib.github.io](https://yusufmusaib-dev.github.io/about-me/)]
 - **Email:** [yusufmusaib.dev@gmail.com](mailto:yusufmusaib.dev@gmail.com)
 - **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/yusuf-musaib-855391191)
